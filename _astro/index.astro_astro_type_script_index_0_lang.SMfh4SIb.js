@@ -1,0 +1,1 @@
+var e=[...document.querySelectorAll(`[data-services] > li`)];for(let t of e){let n=()=>e.forEach(e=>e.classList.toggle(`on`,e===t));t.querySelector(`a`).addEventListener(`pointerenter`,n),t.addEventListener(`focusin`,n)}

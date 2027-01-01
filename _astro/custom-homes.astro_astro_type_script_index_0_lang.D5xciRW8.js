@@ -1,0 +1,1 @@
+var e=matchMedia(`(min-width: 1000px)`);for(let t of document.querySelectorAll(`[data-chart] details`))t.querySelector(`summary`).addEventListener(`click`,n=>{e.matches&&t.open&&n.preventDefault()});

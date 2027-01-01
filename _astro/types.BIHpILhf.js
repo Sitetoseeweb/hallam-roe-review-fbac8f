@@ -1,0 +1,1 @@
+var e=[`Custom home`,`Kitchen`,`Bath`,`Whole-home`],t=[`New`,`Contacted`,`Site visit`,`Proposal sent`,`Won`,`Lost`],n=[`Won`,`Lost`],r=[`Property type`,`Location`,`Budget`,`Timeline`,`Consultation`,`Project answers`];export{t as i,r as n,e as r,n as t};

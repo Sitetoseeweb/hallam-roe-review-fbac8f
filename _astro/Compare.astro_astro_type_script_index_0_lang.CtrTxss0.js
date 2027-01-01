@@ -1,0 +1,1 @@
+for(let e of document.querySelectorAll(`[data-compare]`)){let t=e.querySelector(`input`),n=()=>{let n=Number(t.value);e.style.setProperty(`--at`,`${n}%`),t.setAttribute(`aria-valuetext`,`${n}% before, ${100-n}% after`)};t.addEventListener(`input`,n),n()}
