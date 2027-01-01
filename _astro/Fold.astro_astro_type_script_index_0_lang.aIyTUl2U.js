@@ -1,0 +1,1 @@
+var e=matchMedia(`(max-width: 899px)`),t=[...document.querySelectorAll(`[data-fold]`)],n=()=>t.forEach(t=>t.open=!e.matches);n(),e.addEventListener(`change`,n),addEventListener(`beforeprint`,()=>t.forEach(e=>e.open=!0));
